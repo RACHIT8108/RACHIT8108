@@ -1,7 +1,7 @@
-<a href="https://rachit8108.github.io/RACHIT-Portfolio-/PORTFOLIO%20FINAL.html"><img src="./cloud-stack.svg" width="100%" alt="Rachit Jindal — Cloud Infrastructure, Linux and DevOps"></a>
+<a href="https://rachit8108.github.io/portfolio/"><img src="./cloud-stack.svg" width="100%" alt="Rachit Jindal — Cloud Infrastructure, Linux and DevOps"></a>
 
 <p align="center">
-  <a href="https://rachit8108.github.io/RACHIT-Portfolio-/PORTFOLIO%20FINAL.html"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://rachit8108.github.io/portfolio/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/rachit-1a2b3c/"><strong>LinkedIn ↗</strong></a> &nbsp; · &nbsp;
   <a href="https://github.com/RACHIT8108?tab=repositories"><strong>Repositories</strong></a>
 </p>
